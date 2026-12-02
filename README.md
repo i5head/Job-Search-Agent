@@ -2,7 +2,7 @@
 
 I built this tool to find part-time jobs alongside my physics studies. It brings Swiss vacancies into one local report so I can compare the advertised workload, workplace and commute from St. Gallen, then open the original link. Each search separates new vacancies, jobs seen before and leads worth checking by hand.
 
-<img width="1960" height="169" alt="source-diagnostics" src="https://github.com/user-attachments/assets/4547a940-2195-42f9-9fca-80ad30c957d6" />
+<img width="1960" height="209" alt="report-preview" src="https://github.com/user-attachments/assets/2300e86e-cf96-4369-a98f-24f5c2fb8c6c" />
 
 *Example from the report layout using fictional vacancy data. The report itself is in German.*
 
@@ -102,7 +102,7 @@ In the folder that opens, double-click **latest.html**. Click a job title to rea
 | **Manuell prüfen (Worth checking)** | A portal identifies a relevant Swiss workplace inside the search radius, but the individual advert could not be fully verified. Check the link yourself. The workload is marked **ungeprüft**. |
 | **Ergebnisse je Quelle** | Compare how many links each source returned for inspection, how many pages were read and how many matches, manual leads or errors resulted. |
 
-<img width="1960" height="209" alt="report-preview" src="https://github.com/user-attachments/assets/2300e86e-cf96-4369-a98f-24f5c2fb8c6c" />
+<img width="1960" height="169" alt="source-diagnostics" src="https://github.com/user-attachments/assets/4547a940-2195-42f9-9fca-80ad30c957d6" />
 
 *Illustrative counts. A fetch failure can still be recorded when a later attempt succeeds.*
 
