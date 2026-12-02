@@ -200,5 +200,3 @@ To check history behaviour, run two searches against the same test adverts and k
 Search queries and selected advert URLs go to Tavily. The candidate profile is used by the local model. Timetable and optional maps services receive the destination needed for the route. Before sharing a repository, use a neutral example profile and keep credentials, application records, the history database, logs and personal reports out of version control.
 
 The locality table contains approximate distances derived from the Swiss GeoNames postal code dataset, licensed under CC BY 4.0. The public transport fallback uses the Swiss Transport API. [GeoNames postal codes](https://download.geonames.org/export/zip/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [Swiss Transport API](https://transport.opendata.ch/)
-<img width="1960" height="169" alt="source-diagnostics" src="https://github.com/user-attachments/assets/4547a940-2195-42f9-9fca-80ad30c957d6" />
-<img width="1960" height="209" alt="report-preview" src="https://github.com/user-attachments/assets/2300e86e-cf96-4369-a98f-24f5c2fb8c6c" />
